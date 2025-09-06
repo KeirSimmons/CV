@@ -645,7 +645,7 @@
 % Define a line of cv information(skill)
 % Usage: \cvskill{<type>}{<skillset>}
 \newcommand*{\cvskill}[3]{%
-	\skilltypestyle{#1} \ifthenelse{\equal{#3}{-1}}{}{\percentage{#3}} & \skillsetstyle{#2} \\
+	\skilltypestyle{#1} & \skillsetstyle{#2} \\
 }
 
 % Define an environment for cvmooc
